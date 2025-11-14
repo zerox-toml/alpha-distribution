@@ -1,0 +1,38 @@
+[{"hyperparameter": "activity_cutoff", "value": 5000, "normalized_value": 5000},
+{"hyperparameter": "adjustment_alpha", "value": 0, "normalized_value": "0"}, 
+{"hyperparameter": "adjustment_interval", "value": 100, "normalized_value": 
+100}, {"hyperparameter": "alpha_high", "value": 58982, "normalized_value": 
+"0.9000076295"}, {"hyperparameter": "alpha_low", "value": 45875, 
+"normalized_value": "0.7000076295"}, {"hyperparameter": 
+"alpha_sigmoid_steepness", "value": 0.0, "normalized_value": "0"}, 
+{"hyperparameter": "bonds_moving_avg", "value": 900000, "normalized_value": 
+"4.878909776e-14"}, {"hyperparameter": "bonds_reset_enabled", "value": false, 
+"normalized_value": false}, {"hyperparameter": "commit_reveal_period", "value": 
+1, "normalized_value": 1}, {"hyperparameter": "commit_reveal_weights_enabled", 
+"value": true, "normalized_value": true}, {"hyperparameter": "difficulty", 
+"value": 10000000, "normalized_value": "5.421010862e-13"}, {"hyperparameter": 
+"immunity_period", "value": 0, "normalized_value": 0}, {"hyperparameter": 
+"kappa", "value": 32767, "normalized_value": "0.4999923705"}, {"hyperparameter":
+"liquid_alpha_enabled", "value": false, "normalized_value": false}, 
+{"hyperparameter": "max_burn", "value": 100000000000, "normalized_value": 
+{"rao": 100000000000, "tao": 100.0}}, {"hyperparameter": "max_difficulty", 
+"value": 4611686018427387903, "normalized_value": "0.25"}, {"hyperparameter": 
+"max_regs_per_block", "value": 1, "normalized_value": 1}, {"hyperparameter": 
+"max_validators", "value": 128, "normalized_value": 128}, {"hyperparameter": 
+"max_weight_limit", "value": 65535, "normalized_value": "1"}, {"hyperparameter":
+"min_allowed_weights", "value": 1024, "normalized_value": 1024}, 
+{"hyperparameter": "min_burn", "value": 500000, "normalized_value": {"rao": 
+500000, "tao": 0.0005}}, {"hyperparameter": "min_difficulty", "value": 10000000,
+"normalized_value": "5.421010862e-13"}, {"hyperparameter": 
+"registration_allowed", "value": true, "normalized_value": true}, 
+{"hyperparameter": "rho", "value": 10, "normalized_value": 10}, 
+{"hyperparameter": "serving_rate_limit", "value": 50, "normalized_value": 50}, 
+{"hyperparameter": "subnet_is_active", "value": true, "normalized_value": true},
+{"hyperparameter": "target_regs_per_interval", "value": 2, "normalized_value": 
+2}, {"hyperparameter": "tempo", "value": 99, "normalized_value": 99}, 
+{"hyperparameter": "transfers_enabled", "value": true, "normalized_value": 
+true}, {"hyperparameter": "user_liquidity_enabled", "value": false, 
+"normalized_value": false}, {"hyperparameter": "weights_rate_limit", "value": 
+100, "normalized_value": 100}, {"hyperparameter": "weights_version", "value": 0,
+"normalized_value": 0}, {"hyperparameter": "yuma_version", "value": 2, 
+"normalized_value": 2}]

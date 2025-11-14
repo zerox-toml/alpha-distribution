@@ -1,0 +1,247 @@
+{"netuid": 2, "mechanism_id": 0, "mechanism_count": 1, "name": ": omron", 
+"owner": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY", "owner_identity": 
+"Owner1", "rate": 0.001754136, "emission": 0.0, "tao_pool": 1631.59876659, 
+"alpha_pool": 1087521.203092831, "tempo": {"block_since_last_step": 71, "tempo":
+99}, "registration_cost": 0.0005, "uids": [{"uid": 32, "stake": 
+386838.513146773, "alpha_stake": 386617.22773186, "tao_stake": 2212.854158521, 
+"dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY", "coldkey": 
+"5CwgoTFtSryy9g9PcbCDKrvCdCnREFXykGqtTmKA8JjUzjiR", "identity": "(*Owner 
+controlled)", "claim_type": "Swap"}, {"uid": 16, "stake": 393292.808968067, 
+"alpha_stake": 393259.617379189, "tao_stake": 331.915890193, "dividends": 0.0, 
+"incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FCPTnjevGqAuTttetBy4a24Ej3pH9fiQ8fmvP1ZkrVsLUoT", "coldkey": 
+"5D2d3YMBdLfvdTJwmtEkNLnz3evDqGB97HgB9pGu72HZskx7", "identity": "muv", 
+"claim_type": "Swap"}, {"uid": 56, "stake": 220830.742187492, "alpha_stake": 
+220830.742187492, "tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5Gh1HkshRPgZ6pQVaMomBmLZXpSthefGxDcM5ZWjgEGA4BSf", 
+"coldkey": "5FQqwxJuit819sXsukEUNptKZ2TDQsaYPn56krDjwSJDnP5s", "identity": "~", 
+"claim_type": "-"}, {"uid": 36, "stake": 62926.530997536, "alpha_stake": 
+62921.522528964, "tao_stake": 50.084685937, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5Fy3MjrdKRvUWSuJa4Yd5dmBYunzKNmXnLcvP22NfaTvhQCY", 
+"coldkey": "5HJvTnicbUEyKHE8pu3tWVhECRiqgDmxKE3AcG4H4djeyRK8", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 0, "stake": 61248.637856759, "alpha_stake": 
+59442.822131927, "tao_stake": 18058.157324942, "dividends": 0.0, "incentive": 
+0.0, "emissions": 0.0, "hotkey": 
+"5DHsdG8j37z67bfW66ALP3HXGWcp2mjaXPrspWyCcKMn8ZEj", "coldkey": 
+"5CsxoeDvWsQFZJnDCyzxaNKgA8pBJGUJyE1DThH8xU25qUMg", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 55, "stake": 30005.620070805, "alpha_stake": 
+11612.564694568, "tao_stake": 183930.554542739, "dividends": 0.0, "incentive": 
+0.0, "emissions": 80.947532418, "hotkey": 
+"5Ckdcm5X2EMe8q3V5EH3A6bhNpUEd8ZM61dwfxECjuJLfMUV", "coldkey": 
+"5FeHkLZG1JJqYTeJ6o9jK5wfubJ7o2SuXuqGBgjVkdke7zMv", "identity": "Brainlock", 
+"claim_type": "Swap"}, {"uid": 34, "stake": 9840.753467587, "alpha_stake": 
+9840.753467587, "tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5EqNMg1q36zP5AaUgyjerh5tUcXcZK8kHMK135Uai7tsMGvd", 
+"coldkey": "5FbMj1JiJVsSyfQdV6GkJr6tHiP6DxBtHgFBcjLGy1XH1jak", "identity": "~", 
+"claim_type": "-"}, {"uid": 50, "stake": 4300.906095063, "alpha_stake": 
+4300.906095063, "tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5GTdwF1kKV3Mbn12x1tUTMFQR5VorZhG53Fw8B84mpZe1JM3", 
+"coldkey": "5He5ti6wPLKXzsRsQXfxyqE4beTEU32hD3GCYTxJb1Kd2PKH", "identity": "~", 
+"claim_type": "-"}, {"uid": 29, "stake": 3962.38966015, "alpha_stake": 
+3961.986103977, "tao_stake": 4.035561749, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5FbuNei59GgE36LLHx8wQTJc5cu4CW7caMug5RKfTUBH6XRk", 
+"coldkey": "5CdBuBe69n5mzVXSPSDkScjAW5tjPcus62vwxUXiEbyvSyJQ", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 1, "stake": 433.289500442, "alpha_stake": 
+433.289500442, "tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5FRVrASeVRYXCshZmJ6QcoQtTuS5iS2TDRQYWdikKQ6YoDTn", 
+"coldkey": "5CsxoeDvWsQFZJnDCyzxaNKgA8pBJGUJyE1DThH8xU25qUMg", "identity": "~", 
+"claim_type": "-"}, {"uid": 13, "stake": 339.592992203, "alpha_stake": 
+217.79942941, "tao_stake": 1217.935633101, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5G9WcjZvv2n6qLdpsMqEDHwvtondiiZJnDmbrGrAyC7B573o", 
+"coldkey": "5EFNmcgu7toK9VtXqAQ7DZ9ABTiKRZfhKJd77VJeb4RVXVF5", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 35, "stake": 264.934987246, "alpha_stake": 
+264.934987246, "tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5DoM9NpEv3WHpYFc2AyHd6j5w7PYuZgvvVQ7ftPbAh5nq8hL", 
+"coldkey": "5GugGb3tvmYzJBk5q51fNhgVG5D9RHrVFL67opBcASQ41uJD", "identity": "~", 
+"claim_type": "-"}, {"uid": 17, "stake": 72.477247886, "alpha_stake": 
+52.667988124, "tao_stake": 198.092598461, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5GF2x5cyA8HZcim5WXUndbi1Hs5YthZfqbZLMyjijNqAmG6c", 
+"coldkey": "5FQwc5vF6Ku657RENZBo3d9o8fwSmpMyQ4RfRgTQqaJ7rjYt", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 33, "stake": 1.688464606, "alpha_stake": 
+0.042398627, "tao_stake": 16.460659868, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5EHammhTy9rV9FhDdYeFY98YTMvU8Vz9Zv2FuFQQQyMTptc6", 
+"coldkey": "5CoxgQtQ7gjbDNecnTiqu7R2XVGF5AP2pkKKPajhbRZ13rAr", "identity": 
+"CrypticMax", "claim_type": "Swap"}, {"uid": 54, "stake": 0.521990858, 
+"alpha_stake": 0.024257692, "tao_stake": 4.977331682, "dividends": 0.0, 
+"incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5GEXJdUXxLVmrkaHBfkFmoodXrCSUMFSgPXULbnrRicEt1kK", "coldkey": 
+"5G4mxrN8msvc4jjwp7xoBrtAejTfAMLCMTFGCivY5inmySbq", "identity": 
+"SuperNetOwnerGuy", "claim_type": "Keep"}, {"uid": 20, "stake": 0.125942322, 
+"alpha_stake": 0.002522056, "tao_stake": 1.234202667, "dividends": 0.0, 
+"incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FbfQ61pKLaVAJ8rR2p2B6ioJw6LNpcYgdKuCij6x1dnKoNT", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "Swap"}, {"uid": 31, "stake": 0.048961552, "alpha_stake": 
+0.03092278, "tao_stake": 0.180387725, "dividends": 0.0, "incentive": 0.0, 
+"emissions": 0.0, "hotkey": "5DAAnrj7VHTznn2AWBemMuyBwZWs6FNFjdyVXUeYum3PTXFy", 
+"coldkey": "5CiPPseXPECbkjWCa6MnjNokrgYjMqmKndv2rSnekmSK2DjL", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 2, "stake": 1.443e-06, "alpha_stake": 0.0, 
+"tao_stake": 1.4437e-05, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, 
+"hotkey": "5HR7BFkbZvSZENt5BWN64tktEx4cgmg46Fcevfgf2DvAh5ZP", "coldkey": 
+"5EtWWoEwW3MEGW6CiyD66Q3Kxqg3QSr612GzpzeaMFX4bgzV", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 15, "stake": 1.443e-06, "alpha_stake": 0.0, 
+"tao_stake": 1.4437e-05, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, 
+"hotkey": "5ECaaxg3w2N44mbhcgTjpRB3TMdiLDJ4sB46WQS8F7rE7Dqw", "coldkey": 
+"5HgB7GjB5ZJBUw4tWeudBRYTvCbCBhsVE27nRwQ8VwPQPXpH", "identity": "~", 
+"claim_type": "Swap"}, {"uid": 40, "stake": 2e-09, "alpha_stake": 2e-09, 
+"tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, 
+"hotkey": "5CFqRc5h9k23D4PkR4AcQ9gLBXgBafKJ8mYULj7V1LkqXQQh", "coldkey": 
+"5EgvTaftth7S7Gz9UpnLm2AbCdS9wcw8HeZfVrxNrLippUfC", "identity": "Owner272", 
+"claim_type": "-"}, {"uid": 49, "stake": 1e-09, "alpha_stake": 1e-09, 
+"tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, 
+"hotkey": "5F2Ftw2RUEycYQWGWgff88C1eSYFHCGdTVTy6gAFmNRj3LHj", "coldkey": 
+"5HKWUsYMRwgaB8Gv2F6CV5y6skScxYHCyEkvPmgWSQ1dQ5rS", "identity": "Rapido", 
+"claim_type": "-"}, {"uid": 3, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5CLWYAUSZFcp4bR5exjyqzSX6Ww7eA9UkvF1NPMXBqQArebJ", "coldkey": 
+"5HTbyCfFvVypS1ebibwnKqA46XsB3rmyC6MoSAC6aZs2N5av", "identity": "~", 
+"claim_type": "-"}, {"uid": 4, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DG1wLA1Jw4rhgX1AUdJLfJKydf3FSJModVVBYC1pxrQY3yH", "coldkey": 
+"5Fvg3XGwKETnfPcS8LJxSNSViippcEdqPJ2RL1M4wHWoCHw8", "identity": "~", 
+"claim_type": "-"}, {"uid": 5, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5G1VxucRR2SNKpak3QM7agBhMaxfBs7A8UuVzZRksr32mNmG", "coldkey": 
+"5HTbyCfFvVypS1ebibwnKqA46XsB3rmyC6MoSAC6aZs2N5av", "identity": "~", 
+"claim_type": "-"}, {"uid": 6, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DUg8dYx64UiYBHkcmktG3YmWa9mJ47ULPgiBa7umL276TCS", "coldkey": 
+"5GRGBf7rsLvhEMQMB8CT9QGEBc9xpghok3rEjRfN8FYKqVfc", "identity": "~", 
+"claim_type": "-"}, {"uid": 7, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5D9jucHbgv2hpnqCiQBe3E4Gsu9NNCJoDLzcHXmYEFKXbXLg", "coldkey": 
+"5HTbyCfFvVypS1ebibwnKqA46XsB3rmyC6MoSAC6aZs2N5av", "identity": "~", 
+"claim_type": "-"}, {"uid": 8, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5CDh2yGrLu41yrtAdsmS53byGZQe2Pr7ED3cLaCTzQ5RQbjw", "coldkey": 
+"5GRGBf7rsLvhEMQMB8CT9QGEBc9xpghok3rEjRfN8FYKqVfc", "identity": "~", 
+"claim_type": "-"}, {"uid": 9, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FCQ1ekLLoQCepTiu9wLa7X8bHdKNmNEhf9DCsdUoQBwDhfC", "coldkey": 
+"5HTbyCfFvVypS1ebibwnKqA46XsB3rmyC6MoSAC6aZs2N5av", "identity": "~", 
+"claim_type": "-"}, {"uid": 10, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5Coi3Tit4MBQCYuLMa3pMuxvm3hPXhbCpnk27Tc2TcHWu5hx", "coldkey": 
+"5GRGBf7rsLvhEMQMB8CT9QGEBc9xpghok3rEjRfN8FYKqVfc", "identity": "~", 
+"claim_type": "-"}, {"uid": 11, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FRtdaU25hGnWhfqNTEAToUbaNbhhCnZft155seVGXGSYzEb", "coldkey": 
+"5D9oUa6K8BTszYHVHhh7VZZRUfuwpLhawyJ5yo3Y7FRFve8s", "identity": "~", 
+"claim_type": "-"}, {"uid": 12, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5CB7jTr6sZKSu8tFvfHbXebK8BNkLtp3yRKz6GLBfu1DJi1o", "coldkey": 
+"5GpjdfvrH4AYUt9utAgKBgt3jzahErph7NXwpKF2UnpeQdjc", "identity": "~", 
+"claim_type": "-"}, {"uid": 14, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5CJiAzv3SohMgkhXgMQzZ44z7SSuHgpw5ZrvKmYTiWcDi29H", "coldkey": 
+"5GqAHVYFacifDF3rxraXgsKQWRXx9SaDf1yfqEdDBbc5vqau", "identity": "~", 
+"claim_type": "-"}, {"uid": 18, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5H6ypf7vDY2jrdEGGwixDwkB5XryUHdEWGb58mPL9XveD5uT", "coldkey": 
+"5Dkb1osYL4H9y1MvTvQkGnLV5bJHYSv2Tdf7HQNq78eh9XJh", "identity": "~", 
+"claim_type": "-"}, {"uid": 19, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5HNKrnWMBCUhafPMhimGfHnRDzGnUJAX7EL91xqv2WGBfDXx", "coldkey": 
+"5DFjNomd6xrJYwgS6DN7AMYWqdqm7iVoXRSgymDSMFnT5rvr", "identity": "~", 
+"claim_type": "-"}, {"uid": 21, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5Gjfb8XsWxxUZ5Azw3bv7tCyH8gE12g9UEPkvu8GgC7aLCHW", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 22, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5EerpqELDLqFBMvKX34XdpDujWVcBvSGu5cx6XFUicAnY2x1", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 23, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5F1BKgM5DADyLVz2wUSMhyAy5Tb4qpz336utSYt4fadrYsDY", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 24, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DJJcpit5A6P2Yu4Sz8pYnFsLL8B3BBcDtMvwNa3MHp2yZXC", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 25, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5GNWh4qQnt516oRU6GdzpzMcAinkafqdSR7zpQ4F2eTCEMBY", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 26, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FpnWC2hAGYNe8Z4MCwCxh6MLjLQz5pmhUN8vjjLHFjfaQA9", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 27, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FUH8hzuv98rxkbqrKvhDMtWSku1jCv6PxJaQ4855W6yziFc", "coldkey": 
+"5CkV7PPFWh8EihTK5uLm7VNF4C9hiKJ9UeJJwQuByn3bx82L", "identity": "Patrol", 
+"claim_type": "-"}, {"uid": 28, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5H15KQJu7p7foHC4si2oaHnjutQZBKch8gtCCWy8zwjQsJ1x", "coldkey": 
+"5CrLuBXsos1Kjd4Gyh74kUMdKHeJF7RgsJkMLsJmWSFSrYCK", "identity": "~", 
+"claim_type": "-"}, {"uid": 30, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5GQenM6A7sWGxgmPPAorKGnFQsBWczXDhGhZjkbZq3Wr9wtX", "coldkey": 
+"5G4T9VnZfUDD2vD3MdKsgmbSAsKQq5rtZ73JtQuFA8SRfW14", "identity": "Owner183", 
+"claim_type": "-"}, {"uid": 37, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DtkXpUUaUa8Gk1jsA7ZucJ9xGamTTAn3zmoNKNBqgEs3GCJ", "coldkey": 
+"5G4T9VnZfUDD2vD3MdKsgmbSAsKQq5rtZ73JtQuFA8SRfW14", "identity": "Owner183", 
+"claim_type": "-"}, {"uid": 38, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5Cvdget32Z1A6aUSozES4qUWhRaeQezdBJhFH7HP159SA3ut", "coldkey": 
+"5DoabvnGpVLkXiwsPgFcMG7AqGpLkEChLxsi8KdrMKm3TPx4", "identity": "~", 
+"claim_type": "-"}, {"uid": 39, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5C8Bxo2z73CaWoyPuoDW6qR8Q4R7UUmqEtqJXzZZFxpQCyQr", "coldkey": 
+"5CPJgDmazudWFGLBRJY4ziqbLBEMKy7ggKDSPGAXQWkGgb3R", "identity": "~", 
+"claim_type": "-"}, {"uid": 41, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5EbjumNyxaFDgZzNBGWxgKoF6XW8jtGuE1BrST4q7VbKsRD4", "coldkey": 
+"5EgvTaftth7S7Gz9UpnLm2AbCdS9wcw8HeZfVrxNrLippUfC", "identity": "Owner272", 
+"claim_type": "-"}, {"uid": 42, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DCq9YhnQQLeaZYCbVcFvWg47MQXnCPT6F2AwCRDdKgThsxi", "coldkey": 
+"5CRqwamwtkJncKaWKiZMjp1evbc7aEyQDbaTpqhuQRSWkviZ", "identity": "Owner222", 
+"claim_type": "-"}, {"uid": 43, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5Gh4WVikaHf8oy7pFQV4Bh52cAzARJrDMDYqejskvZoMgg4c", "coldkey": 
+"5CRqwamwtkJncKaWKiZMjp1evbc7aEyQDbaTpqhuQRSWkviZ", "identity": "Owner222", 
+"claim_type": "-"}, {"uid": 44, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FWcUgjKhBrgkqCp5Ko6pJUGEJ2DdyVTJ8xENRCmu8d56GNW", "coldkey": 
+"5CRqwamwtkJncKaWKiZMjp1evbc7aEyQDbaTpqhuQRSWkviZ", "identity": "Owner222", 
+"claim_type": "-"}, {"uid": 45, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DRZZc767KozQpH2q4VTxLCfjG7dkS669nGaLRAmhibKj6zZ", "coldkey": 
+"5CRqwamwtkJncKaWKiZMjp1evbc7aEyQDbaTpqhuQRSWkviZ", "identity": "Owner222", 
+"claim_type": "-"}, {"uid": 46, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5E4ZXFwyN22J1ibaQPxCTuVfgy3Z1qNC19T4rcKxdCYxvcei", "coldkey": 
+"5CRqwamwtkJncKaWKiZMjp1evbc7aEyQDbaTpqhuQRSWkviZ", "identity": "Owner222", 
+"claim_type": "-"}, {"uid": 47, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5DHztiF9AFWvF3ScsX1dZ8Afrz5XMG1NsAELR158gjz4sZJG", "coldkey": 
+"5CRqwamwtkJncKaWKiZMjp1evbc7aEyQDbaTpqhuQRSWkviZ", "identity": "Owner222", 
+"claim_type": "-"}, {"uid": 48, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5ExkEK257NQ92LpvfE62pxcEtMXqi4FLkNL6UTYrCkTHak9J", "coldkey": 
+"5GcAdhsLbtRYA8zNbajwjtmMuELRF45unMNZKW9emvBoGLQF", "identity": "~", 
+"claim_type": "-"}, {"uid": 51, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FUJXng5XyrvjvKQVNUmHSnvdrtijpPRqjpxwGFqkSTBHfZA", "coldkey": 
+"5HjGY6PTaKXgZwzpWS2ft8TbbuzYvbKFcyowYMRSrDh1erFa", "identity": "~", 
+"claim_type": "-"}, {"uid": 52, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5H6DLPcsCqXCEk97uXG8mC19k2mvriYS8zomfM72cKhpbXZA", "coldkey": 
+"5CiXxtyq6kaT6fZjrBV38UxqQPLoa9gVDJQ3NwA9Fuv3qdZ3", "identity": "~", 
+"claim_type": "-"}, {"uid": 53, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5FjqwEkaQ2FAHJRq1kAUZ2x5uqUSHBt1LYZm3rJVBah9JcDs", "coldkey": 
+"5E9ehJbjyFPrE3Sh6jeM2qLRJ5cMRtaAwB8YvNHCyMi6ZLG1", "identity": "Gaia Test 
+Miner", "claim_type": "-"}, {"uid": 57, "stake": 0.0, "alpha_stake": 0.0, 
+"tao_stake": 0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, 
+"hotkey": "5DRRAqF3wZNhS4idViPc5yMXyjZ9SupVJbyHHRkWrBx1kvcr", "coldkey": 
+"5DhqzYJvVCR3WmPUhp5dt4tFVjfQBZu4sff7BoVihjt7iNnF", "identity": "~", 
+"claim_type": "-"}, {"uid": 58, "stake": 0.0, "alpha_stake": 0.0, "tao_stake": 
+0.0, "dividends": 0.0, "incentive": 0.0, "emissions": 0.0, "hotkey": 
+"5H6iMUS5vKAEmc5ApBhhRkdUzQ3T6ayNAo3dar8uxmwoWGVK", "coldkey": 
+"5EhRenp8ZfJj8JPekHVEN1GYp3LzzeVoK7VZiRwziYzW8EcA", "identity": "~", 
+"claim_type": "-"}]}
