@@ -1,7 +1,7 @@
 
-# Bitstart Distribution Toolkit
+# Subnet Distribution Toolkit
 
-This repository contains a lightweight miner/validator template plus a production-ready alpha distribution script used to pay Bitstart (netuid 2) contributors. The focus is on fault‑tolerant payouts with verifiable accounting, minimal gas waste, and straightforward operator workflows.
+This repository contains a lightweight miner/validator template plus a production-ready alpha distribution script used to pay subnet contributors. The focus is on fault‑tolerant payouts with verifiable accounting, minimal gas waste, and straightforward operator workflows.
 
 ## Quick Start
 
@@ -44,28 +44,5 @@ python alpha_distributor.py \
   --transfer-fee-tao 0.002 \
   --reserve-alpha 5 \
   --min-payout 0.05 \
-  --report-path reports/bitstart-netuid2-dryrun.json \
-  --dry-run
+  --report-path reports/bitstart-netuid2-dryrun.json
 ```
-
-Remove `--dry-run` to execute the live transfers. Review the generated JSON report for `post_verification_failures`. If the array is empty, every contributor was paid successfully.
-
-## Reports
-
-Each report captures:
-
-- Command metadata (network, wallet, fee assumptions, reserve).
-- Subnet snapshot (owner, price, pools, tempo).
-- Recipient entries showing pledged amount, expected share, gas deducted, actual payout, retry count, and verification result.
-
-Use these files for accountability, dashboards, or downstream analytics.
-
-## Development Notes
-
-- Tests live in `tests/` (`pytest tests/test_alpha_distributor.py`) and cover subnet snapshots and fee deductions.
-- `.gitignore` follows the standard Python template and excludes local artifacts such as `reports/`, balance exports, and virtual envs.
-- `miner.py` and `validator.py` remain as reference implementations for subnet actors. They are optional for payout automation but demonstrate basic Bittensor interactions.
-
-## License
-
-MIT – see `LICENSE`.
