@@ -1,5 +1,5 @@
 
-# Subnet Distribution Toolkit
+# Subnet Distribution Script
 
 This repository contains a lightweight miner/validator template plus a production-ready alpha distribution script used to pay subnet contributors. The focus is on fault‑tolerant payouts with verifiable accounting, minimal gas waste, and straightforward operator workflows.
 
